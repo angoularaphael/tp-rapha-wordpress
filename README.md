@@ -1,6 +1,4 @@
-# TP Docker - WordPress + MySQL
-
-TP du cours "Virtualisation & conteneurs Docker". Le but : faire tourner un WordPress branché sur une base MySQL, uniquement avec des conteneurs, et montrer que les données survivent quand on supprime les conteneurs.
+# TP Docker , WordPress + MySQL
 
 J'ai fait les trois niveaux :
 
@@ -47,15 +45,6 @@ docker compose up -d --build
 ---
 
 ## Niveau 1 - WordPress + MySQL en CLI
-
-Le schéma de ce que j'ai monté :
-
-```
-navigateur --> localhost:3000 --> [ web : WordPress ] --db:3306--> [ db : MySQL ]
-                                         |                               |
-                                   volume wpdata                   volume dbdata
-                     (tout ça sur le réseau wp-net)
-```
 
 ### 1. Le réseau
 
